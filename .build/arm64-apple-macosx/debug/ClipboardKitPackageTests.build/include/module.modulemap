@@ -1,0 +1,3 @@
+module ClipboardKitPackageTests {
+    header "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/ClipboardKitPackageTests.build/include/ClipboardKitPackageTests-Swift.h"
+}

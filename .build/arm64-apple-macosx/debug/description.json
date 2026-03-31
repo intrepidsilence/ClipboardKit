@@ -1,0 +1,650 @@
+{
+  "builtTestProducts" : [
+    {
+      "binaryPath" : "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/ClipboardKitPackageTests.xctest/Contents/MacOS/ClipboardKitPackageTests",
+      "packagePath" : "/private/tmp/ClipboardKit",
+      "productName" : "ClipboardKitPackageTests"
+    }
+  ],
+  "copyCommands" : {
+
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.ClipboardKit-arm64-apple-macosx-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/ClipboardKit.build/sources",
+      "importPath" : "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/private/tmp/ClipboardKit/Sources/ClipboardKit/ClipboardKit.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/tmp/ClipboardKit/Sources/ClipboardKit/IOSClipboardObserver.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/tmp/ClipboardKit/Sources/ClipboardKit/MacOSClipboardObserver.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/ClipboardKit.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "ClipboardKit",
+      "moduleOutputPath" : "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/Modules/ClipboardKit.swiftmodule",
+      "objects" : [
+        "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/ClipboardKit.build/ClipboardKit.swift.o",
+        "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/ClipboardKit.build/IOSClipboardObserver.swift.o",
+        "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/ClipboardKit.build/MacOSClipboardObserver.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx14.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j18",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/ClipboardKit.build/include/ClipboardKit-Swift.h",
+        "-swift-version",
+        "6",
+        "-enable-experimental-feature",
+        "StrictConcurrency",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.4.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-warnings-as-errors",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.4.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "clipboardkit"
+      ],
+      "outputFileMapPath" : "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/ClipboardKit.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/ClipboardKit.build/ClipboardKit.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/ClipboardKit.build/IOSClipboardObserver.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/ClipboardKit.build/MacOSClipboardObserver.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/Modules/ClipboardKit.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/private/tmp/ClipboardKit/Sources/ClipboardKit/ClipboardKit.swift",
+        "/private/tmp/ClipboardKit/Sources/ClipboardKit/IOSClipboardObserver.swift",
+        "/private/tmp/ClipboardKit/Sources/ClipboardKit/MacOSClipboardObserver.swift"
+      ],
+      "tempsPath" : "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/ClipboardKit.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.ClipboardKitPackageTests-arm64-apple-macosx-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/ClipboardKitPackageTests.build/sources",
+      "importPath" : "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/ClipboardKitPackageTests.derived/runner.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/Modules/ClipboardKitTests.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/ClipboardKitPackageTests.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "ClipboardKitPackageTests",
+      "moduleOutputPath" : "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/Modules/ClipboardKitPackageTests.swiftmodule",
+      "objects" : [
+        "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/ClipboardKitPackageTests.build/runner.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx14.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-Xfrontend",
+        "-enable-cross-import-overlays",
+        "-j18",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/ClipboardKitPackageTests.build/include/ClipboardKitPackageTests-Swift.h",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.4.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-warnings-as-errors",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.4.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "clipboardkit"
+      ],
+      "outputFileMapPath" : "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/ClipboardKitPackageTests.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/ClipboardKitPackageTests.build/runner.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/Modules/ClipboardKitPackageTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/ClipboardKitPackageTests.derived/runner.swift"
+      ],
+      "tempsPath" : "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/ClipboardKitPackageTests.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.ClipboardKitTests-arm64-apple-macosx-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/ClipboardKitTests.build/sources",
+      "importPath" : "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/private/tmp/ClipboardKit/Tests/ClipboardKitTests/ClipboardKitTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/Modules/ClipboardKit.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/ClipboardKitTests.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "ClipboardKitTests",
+      "moduleOutputPath" : "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/Modules/ClipboardKitTests.swiftmodule",
+      "objects" : [
+        "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/ClipboardKitTests.build/ClipboardKitTests.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx14.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-Xfrontend",
+        "-enable-cross-import-overlays",
+        "-j18",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-swift-version",
+        "6",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.4.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-warnings-as-errors",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.4.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "clipboardkit"
+      ],
+      "outputFileMapPath" : "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/ClipboardKitTests.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/ClipboardKitTests.build/ClipboardKitTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/Modules/ClipboardKitTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/private/tmp/ClipboardKit/Tests/ClipboardKitTests/ClipboardKitTests.swift"
+      ],
+      "tempsPath" : "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/ClipboardKitTests.build",
+      "wholeModuleOptimization" : false
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "ClipboardKit" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "ClipboardKit",
+      "-package-name",
+      "clipboardkit",
+      "-c",
+      "/private/tmp/ClipboardKit/Sources/ClipboardKit/ClipboardKit.swift",
+      "/private/tmp/ClipboardKit/Sources/ClipboardKit/IOSClipboardObserver.swift",
+      "/private/tmp/ClipboardKit/Sources/ClipboardKit/MacOSClipboardObserver.swift",
+      "-I",
+      "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx14.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j18",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/ClipboardKit.build/include/ClipboardKit-Swift.h",
+      "-swift-version",
+      "6",
+      "-enable-experimental-feature",
+      "StrictConcurrency",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.4.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-warnings-as-errors",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.4.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "clipboardkit",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ],
+    "ClipboardKitPackageTests" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "ClipboardKitPackageTests",
+      "-package-name",
+      "clipboardkit",
+      "-c",
+      "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/ClipboardKitPackageTests.derived/runner.swift",
+      "-I",
+      "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx14.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-Xfrontend",
+      "-enable-cross-import-overlays",
+      "-j18",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/ClipboardKitPackageTests.build/include/ClipboardKitPackageTests-Swift.h",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.4.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-warnings-as-errors",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.4.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "clipboardkit",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ],
+    "ClipboardKitTests" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "ClipboardKitTests",
+      "-package-name",
+      "clipboardkit",
+      "-c",
+      "/private/tmp/ClipboardKit/Tests/ClipboardKitTests/ClipboardKitTests.swift",
+      "-I",
+      "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx14.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-Xfrontend",
+      "-enable-cross-import-overlays",
+      "-j18",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-swift-version",
+      "6",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.4.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-warnings-as-errors",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.4.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "clipboardkit",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "ClipboardKit" : [
+
+    ],
+    "ClipboardKitPackageTests" : [
+      "ClipboardKitTests",
+      "ClipboardKit"
+    ],
+    "ClipboardKitTests" : [
+      "ClipboardKit"
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+    "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/ClipboardKitPackageTests.derived/runner.swift" : {
+      "inputs" : [
+
+      ],
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/ClipboardKitPackageTests.derived/runner.swift"
+        }
+      ]
+    }
+  },
+  "traitConfiguration" : {
+    "default" : {
+
+    }
+  },
+  "writeCommands" : {
+    "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/ClipboardKit.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/tmp/ClipboardKit/Sources/ClipboardKit/ClipboardKit.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/tmp/ClipboardKit/Sources/ClipboardKit/IOSClipboardObserver.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/tmp/ClipboardKit/Sources/ClipboardKit/MacOSClipboardObserver.swift"
+        }
+      ],
+      "outputFilePath" : "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/ClipboardKit.build/sources"
+    },
+    "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/ClipboardKitPackageTests.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/ClipboardKitPackageTests.derived/runner.swift"
+        }
+      ],
+      "outputFilePath" : "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/ClipboardKitPackageTests.build/sources"
+    },
+    "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/ClipboardKitPackageTests.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/ClipboardKit.build/ClipboardKit.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/ClipboardKit.build/IOSClipboardObserver.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/ClipboardKit.build/MacOSClipboardObserver.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/ClipboardKitPackageTests.build/runner.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/ClipboardKitTests.build/ClipboardKitTests.swift.o"
+        }
+      ],
+      "outputFilePath" : "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/ClipboardKitPackageTests.product/Objects.LinkFileList"
+    },
+    "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/ClipboardKitTests.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/tmp/ClipboardKit/Tests/ClipboardKitTests/ClipboardKitTests.swift"
+        }
+      ],
+      "outputFilePath" : "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/ClipboardKitTests.build/sources"
+    },
+    "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+    }
+  }
+}
