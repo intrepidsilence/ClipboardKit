@@ -1,3 +1,0 @@
-module ClipboardKit {
-    header "/private/tmp/ClipboardKit/.build/arm64-apple-macosx/debug/ClipboardKit.build/include/ClipboardKit-Swift.h"
-}
